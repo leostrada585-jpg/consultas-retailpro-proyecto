@@ -56,7 +56,7 @@ ORDER BY total_facturado DESC
 
 -- El 44,8 % de las unidades vendidas se concentra en el producto 2 pero representa unicamente casi el 6 % del total facturado.
 -- Todos los clientes realizaron al menos dos pedidos pero los clientes 1 y 5 representan mas del 70 % del total facturado.
--- Hubo una baja en la facturacion en el  mes 5  respecto al mes 4 del 62 %  a pesar del incremento en unidades vendidas
+--Unicamente la facturacion de los productos 1 y 3 esta por encima de la facturacion promedio por producto.
 
 
 
